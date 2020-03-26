@@ -1,1 +1,1 @@
-[[images/screenshots/cool_refraction.png]]
+RayTracing wiki
