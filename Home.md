@@ -2,6 +2,8 @@ RayTracing wiki
 
 [[images/cool_refraction.png]]
 
+[[images/9spheres.png]]
+
 [[images/testScene_refraction.png]]
 
 [[images/infinite_reflexion.png]]
