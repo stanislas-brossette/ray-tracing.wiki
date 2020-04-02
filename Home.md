@@ -23,3 +23,5 @@ RayTracing wiki
 [[images/checkerboard3.png]]
 
 [[images/refraction_index_1.1_1.2_1.3_1.4_1.5.png]]
+
+[[images/got.png]]
