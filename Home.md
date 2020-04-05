@@ -34,3 +34,7 @@ Inclusion of .bmp images as textures:
 
 Shadow intensity function of distance traveled in medium:
 [[images/transparentShadow.png]]
+
+Accelerated mesh rendering with tight bounding polyhedron:
+[[images/mesh_checker.png]]
+[[images/mesh_checker_polyhedron.png]]
