@@ -38,3 +38,6 @@ Shadow intensity function of distance traveled in medium:
 Accelerated mesh rendering with tight bounding polyhedron:
 [[images/mesh_checker.png]]
 [[images/mesh_checker_polyhedron.png]]
+
+Mesh can be transparent:
+[[images/mesh_checker_transparent.png]]
