@@ -45,8 +45,6 @@ Accelerated mesh rendering with tight bounding polyhedron. Self-shadowing, refle
 Use of a hierarchy of bounding volumes (HBV) to accelerate triangle intersection research.
 The following images illustrate the aspect of the different levels of recursion of HBV and we provide indicative rendering durations associated with each.
 
-[[images/HBV/render.png]]
-
 level 0
 preprocessingTime:           0.071[s]
 simplified render time:      0.772[s]
@@ -94,3 +92,6 @@ preprocessingTime:          10.289[s]
 simplified render time:      6.527[s]
 render time:                23.522[s]
 [[images/HBV/7.png]]
+
+Final render (the final render is the same with any HBV level)
+[[images/HBV/render.png]]
