@@ -1,7 +1,7 @@
 RayTracing wiki
 
 Reflexion and refraction:
-[[images/cool_refraction.png]]
+[[images/cool_refraction_2.png]]
 
 Multiple recursive reflexions:
 [[images/9spheres.png]]
