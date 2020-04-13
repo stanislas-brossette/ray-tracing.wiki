@@ -99,3 +99,6 @@ Final render (the final render is the same with any HBV level)
 Compatibility with .obj mesh files and vertex smoothing
 [[images/monkey.png]]
 [[images/monkey_transparent.png]]
+
+Video Generation
+[[images/monkeyLoop640.gif]]
