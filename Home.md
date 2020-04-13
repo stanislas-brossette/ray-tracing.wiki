@@ -95,3 +95,7 @@ render time:                23.522[s]
 
 Final render (the final render is the same with any HBV level)
 [[images/HBV/render.png]]
+
+Compatibility with .obj mesh files and vertex smoothing
+[[images/monkey.png]]
+[[images/monkey_transparent.png]]
